@@ -1,4 +1,7 @@
-<img alt="深夜的工作台" src="assets/banner.gif" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.jpg">
+  <img alt="深夜的工作台 / A workstation at night" src="assets/banner.webp" width="100%">
+</picture>
 
 ### 👋 Hi there, I'm V3teran
 
